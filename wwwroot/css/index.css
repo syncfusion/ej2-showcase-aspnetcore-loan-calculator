@@ -54,13 +54,26 @@
   transform: translate(-50%, -50%);
 }
 
+.page-description {
+  margin: 0;
+  padding: 8px 15px 0;
+  text-align: center;
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #989CA9;
+  background: none;
+}
+
 .top-space {
   margin-top: 30px;
   margin-bottom: 15px;
 }
 
-.top-space h6 {
+.top-space h2 {
   position: relative;
+  margin-top: 10px;
+  margin-bottom: 10px;
 }
 
 .emi-content {
@@ -70,10 +83,12 @@
   padding: 0 44px;
 }
 
-.emi-content h6 {
+.emi-content h2 {
   font-family: 'Raleway', sans-serif;
   font-weight: 500;
   text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
 }
 
 .emi-content .emi-header {
@@ -98,7 +113,7 @@
   text-align: center;
 }
 
-.emi-content > div > h6 {
+.emi-content > div > h2 {
   text-align: left;
 }
 
@@ -140,13 +155,23 @@
   background: linear-gradient(#F3A55B, #FB6589);
 }
 
-.pie-content h5 {
+.pie-content .pie-value {
   font-size: 18px;
   font-family: "Roboto";
   font-weight: 500;
   color: #F5F5F5;
   padding: 5px 0 10px;
   text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  line-height: 1.1;
+}
+
+.emi-value {
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.1;
+  margin-top: 20px;
 }
 
 .pie-content > div {
@@ -636,7 +661,7 @@ body {
     padding: 0;
     float: none;
   }
-  .emi-content h6 {
+  .emi-content h2 {
     font-size: 23px;
   }
   .emi-content h1 {
@@ -661,7 +686,7 @@ body {
     display: inline-block;
     margin: 0;
   }
-  .pie-content h5 {
+  .pie-content .pie-value {
     display: inline-block;
     margin: 0;
     padding: 5px;
@@ -669,7 +694,7 @@ body {
   .pie-content .pie-total span {
     display: inline-block;
   }
-  .pie-content .pie-total p {
+  .pie-content .pie-total span > p {
     display: block;
   }
   .main-content .loan-content .graph-text {
